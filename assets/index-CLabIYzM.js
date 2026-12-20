@@ -18,7 +18,7 @@
     <main id="top">
       <section class="hero section-pad" aria-labelledby="hero-title">
         <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="signal"></span> Practical effects / Johannesburg / SA-011</p>
+          <p class="eyebrow"><span class="signal"></span> Practical effects / Observatory, JHB / SA-011</p>
           <p class="hero-kicker">Welcome to the specimen room</p>
           <h1 id="hero-title">The body<br /><em>is the canvas.</em></h1>
           <p class="hero-intro">Cranium & Clay builds the evidence of another life: wounds with memory, creatures with a pulse, and characters that hold up under a close-up.</p>
@@ -72,7 +72,7 @@
       </section>
 
       <section id="contact" class="contact section-pad">
-        <div class="contact-card"><div class="contact-mark"><img src="/craniumandclay-pages/assets/cranium-clay-profile-mark.png" alt="Cranium and Clay Studios mark" /></div><div><p class="eyebrow">Open a case file</p><h2>Bring us the<br /><em>character.</em></h2><p>Music video. Film. Fashion. Editorial. Send the brief, the references and the date. We will build the evidence.</p><a class="button button-light" href="mailto:Linahmarakalala142@gmail.com">Start an enquiry <span>↗</span></a></div><div class="contact-meta"><span>Johannesburg, South Africa</span><span>Linahmarakalala142@gmail.com</span><span>Instagram / @dj_pulse007</span></div></div>
+        <div class="contact-card"><div class="contact-mark"><img src="/craniumandclay-pages/assets/cranium-clay-profile-mark.png" alt="Cranium and Clay Studios mark" /></div><div><p class="eyebrow">Open a case file</p><h2>Bring us the<br /><em>character.</em></h2><p>Music video. Film. Fashion. Editorial. Send the brief, the references and the date. We will build the evidence.</p><a class="button button-light" href="mailto:Linahmarakalala142@gmail.com">Start an enquiry <span>↗</span></a></div><div class="contact-meta"><span>Observatory, JHB</span><span>Linahmarakalala142@gmail.com</span><span>Instagram / Cranium &amp; Clay Studios</span></div></div>
       </section>
     </main>
     <footer class="site-footer"><span>© 2026 Cranium & Clay Studios</span><span>Practical SFX / Prosthetics / Character Design</span><span>Built from skin, clay & light</span></footer>
